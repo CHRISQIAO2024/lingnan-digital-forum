@@ -97,6 +97,27 @@
 
   // Render events grid
   var eventsGrid = document.getElementById('cj-events-grid');
+  var eventControllers = {};
+
+  function setCardExpanded(ctrl, expanded) {
+    ctrl.toggleBtn.setAttribute('aria-expanded', expanded ? 'true' : 'false');
+    ctrl.toggleBtn.textContent = expanded ? '收起回顾 −' : '查看回顾 ＋';
+    ctrl.body.hidden = !expanded;
+    ctrl.card.classList.toggle('is-open', expanded);
+  }
+
+  function openEventFromHash() {
+    var hash = window.location.hash;
+    if (!hash || hash.length < 2) return;
+    var targetId = hash.slice(1);
+    var ctrl = eventControllers[targetId];
+    if (!ctrl) return;
+    setCardExpanded(ctrl, true);
+    requestAnimationFrame(function () {
+      ctrl.card.scrollIntoView({ behavior: 'auto', block: 'start' });
+    });
+  }
+
   if (eventsGrid) {
     data.events.forEach(function (ev) {
       var card = document.createElement('article');
@@ -106,7 +127,7 @@
       var photoBtn = document.createElement('button');
       photoBtn.type = 'button';
       photoBtn.className = 'cj-photo-btn cj-card-cover';
-      photoBtn.setAttribute('data-caption', ev.date + '　' + ev.title);
+      photoBtn.setAttribute('data-caption', ev.date + '　' + ev.title + (ev.coverCaption ? ' · ' + ev.coverCaption : ''));
       photoBtn.setAttribute('aria-label', '放大查看：' + ev.coverAlt);
 
       var coverImg = document.createElement('img');
@@ -116,6 +137,13 @@
       coverImg.decoding = 'async';
       photoBtn.appendChild(coverImg);
       card.appendChild(photoBtn);
+
+      if (ev.coverCaption) {
+        var coverCap = document.createElement('p');
+        coverCap.className = 'cj-caption cj-cover-caption';
+        coverCap.textContent = ev.coverCaption;
+        card.appendChild(coverCap);
+      }
 
       var head = document.createElement('div');
       head.className = 'cj-card-head';
@@ -127,8 +155,19 @@
 
       var titleEl = document.createElement('h3');
       titleEl.className = 'cj-card-title';
-      titleEl.textContent = ev.title;
+      var titleBtn = document.createElement('button');
+      titleBtn.type = 'button';
+      titleBtn.className = 'cj-card-title-btn';
+      titleBtn.textContent = ev.title;
+      titleEl.appendChild(titleBtn);
       head.appendChild(titleEl);
+
+      if (ev.subtitle) {
+        var subEl = document.createElement('p');
+        subEl.className = 'cj-card-subtitle';
+        subEl.textContent = ev.subtitle;
+        head.appendChild(subEl);
+      }
 
       var locEl = document.createElement('p');
       locEl.className = 'cj-card-loc';
@@ -149,14 +188,46 @@
       body.id = ev.id + '-body';
       body.hidden = true;
 
-      var summaryP = document.createElement('p');
-      summaryP.className = 'cj-card-summary';
-      summaryP.textContent = ev.summary;
-      body.appendChild(summaryP);
+      if (ev.paragraphs && ev.paragraphs.length) {
+        var articleBox = document.createElement('article');
+        articleBox.className = 'cj-press-article';
+
+        if (ev.articleTitle) {
+          var aTitle = document.createElement('h4');
+          aTitle.className = 'cj-press-title';
+          aTitle.textContent = ev.articleTitle;
+          articleBox.appendChild(aTitle);
+        }
+
+        if (ev.articleSubtitle) {
+          var aSub = document.createElement('p');
+          aSub.className = 'cj-press-subtitle';
+          aSub.textContent = ev.articleSubtitle;
+          articleBox.appendChild(aSub);
+        }
+
+        var proseDiv = document.createElement('div');
+        proseDiv.className = 'cj-prose';
+        ev.paragraphs.forEach(function (paraText) {
+          var p = document.createElement('p');
+          p.textContent = paraText;
+          proseDiv.appendChild(p);
+        });
+        articleBox.appendChild(proseDiv);
+        body.appendChild(articleBox);
+      } else if (ev.summary) {
+        var summaryP = document.createElement('p');
+        summaryP.className = 'cj-card-summary';
+        summaryP.textContent = ev.summary;
+        body.appendChild(summaryP);
+      }
 
       if (ev.photos && ev.photos.length) {
         var moreGrid = document.createElement('div');
         moreGrid.className = 'cj-more-grid';
+        if (ev.photos.length === 2) {
+          moreGrid.classList.add('cj-more-grid-2');
+        }
         ev.photos.forEach(function (ph) {
           var fig = document.createElement('figure');
           fig.className = 'cj-more-item';
@@ -191,16 +262,25 @@
         body.appendChild(creditsP);
       }
 
-      toggleBtn.addEventListener('click', function () {
+      var ctrl = { card: card, toggleBtn: toggleBtn, body: body };
+      eventControllers[ev.id] = ctrl;
+
+      function handleToggle() {
         var expanded = toggleBtn.getAttribute('aria-expanded') === 'true';
-        toggleBtn.setAttribute('aria-expanded', expanded ? 'false' : 'true');
-        toggleBtn.textContent = expanded ? '查看回顾 ＋' : '收起回顾 −';
-        body.hidden = expanded;
-        card.classList.toggle('is-open', !expanded);
-      });
+        setCardExpanded(ctrl, !expanded);
+        if (expanded) {
+          card.scrollIntoView({ behavior: 'auto', block: 'nearest' });
+        }
+      }
+
+      toggleBtn.addEventListener('click', handleToggle);
+      titleBtn.addEventListener('click', handleToggle);
 
       card.appendChild(body);
       eventsGrid.appendChild(card);
     });
+
+    openEventFromHash();
+    window.addEventListener('hashchange', openEventFromHash);
   }
 })();

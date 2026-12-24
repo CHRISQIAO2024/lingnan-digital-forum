@@ -412,6 +412,56 @@ summary:focus-visible {
   line-height: 1.45;
 }
 
+.cj-card-title-btn {
+  background: none;
+  border: 0;
+  padding: 0;
+  text-align: left;
+  font: inherit;
+  color: inherit;
+  line-height: inherit;
+  cursor: pointer;
+}
+
+.cj-card-subtitle {
+  margin: -4px 0 6px;
+  font-size: 14px;
+  color: var(--cj-gold);
+}
+
+.cj-cover-caption {
+  display: none;
+  text-align: center;
+}
+
+.cj-card.is-open .cj-cover-caption {
+  display: block;
+}
+
+.cj-press-article {
+  margin-bottom: 22px;
+}
+
+.cj-press-title {
+  margin: 0 0 6px;
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 1.4;
+  color: var(--cj-navy);
+}
+
+.cj-press-subtitle {
+  margin: 0 0 18px;
+  font-size: 15px;
+  line-height: 1.65;
+  color: var(--cj-gold);
+  max-width: 46em;
+}
+
+.cj-more-grid-2 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
 .cj-card-loc {
   font-size: 14px;
   color: var(--cj-muted);

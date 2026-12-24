@@ -555,6 +555,66 @@ summary:focus-visible {
   margin: 0 0 14px;
 }
 
+.cj-honor-batches {
+  margin-top: 34px;
+}
+
+.cj-honor-batch + .cj-honor-batch {
+  margin-top: 40px;
+}
+
+.cj-honor-batch-title {
+  margin: 0 0 10px;
+  font-size: 21px;
+  font-weight: 400;
+  line-height: 1.45;
+  color: var(--cj-navy);
+}
+
+.cj-honor-notice {
+  margin: 0 0 20px;
+  max-width: 48em;
+  font-size: 16px;
+  line-height: 1.8;
+  color: var(--cj-muted);
+}
+
+.cj-honor-table-wrap {
+  max-width: 640px;
+}
+
+.cj-honor-table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+  font-size: 17px;
+  line-height: 1.75;
+}
+
+.cj-honor-table th,
+.cj-honor-table td {
+  padding: 11px 14px;
+  text-align: left;
+  border-bottom: 1px solid var(--cj-line);
+  vertical-align: top;
+}
+
+.cj-honor-table thead th {
+  font-weight: 700;
+  color: var(--cj-navy);
+  border-bottom: 1.5px solid rgba(13, 40, 73, 0.25);
+  background: var(--cj-surface);
+}
+
+.cj-honor-table th:first-child,
+.cj-honor-table td:first-child {
+  width: 46%;
+}
+
+.cj-honor-table tbody tr:hover {
+  background: rgba(243, 239, 230, 0.45);
+}
+
 .cj-book-actions {
   display: flex;
   flex-wrap: wrap;
@@ -809,6 +869,19 @@ summary:focus-visible {
   .cj-council-box,
   .cj-card.is-open {
     padding: 18px;
+  }
+  .cj-honor-batch-title {
+    font-size: 19px;
+  }
+  .cj-honor-notice {
+    font-size: 15px;
+  }
+  .cj-honor-table {
+    font-size: 16px;
+  }
+  .cj-honor-table th,
+  .cj-honor-table td {
+    padding: 10px;
   }
 }
 

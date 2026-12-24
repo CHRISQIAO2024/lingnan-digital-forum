@@ -222,6 +222,23 @@
         body.appendChild(summaryP);
       }
 
+      if (ev.reports) {
+        var reports = document.createElement('div');
+        reports.className = 'cj-prose';
+        ev.reports.forEach(function (report) {
+          var row = document.createElement('p');
+          var link = document.createElement('a');
+          link.className = 'cj-text-link';
+          link.href = report.url;
+          link.target = '_blank';
+          link.rel = 'noopener noreferrer';
+          link.textContent = report.title + ' ↗';
+          row.append(report.label + ' · ', link);
+          reports.appendChild(row);
+        });
+        body.appendChild(reports);
+      }
+
       if (ev.photos && ev.photos.length) {
         var moreGrid = document.createElement('div');
         moreGrid.className = 'cj-more-grid';

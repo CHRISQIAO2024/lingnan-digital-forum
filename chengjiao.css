@@ -735,7 +735,7 @@ summary:focus-visible {
     padding: 12px 0;
   }
   .cj-nav-links {
-    gap: 14px;
+    gap: 6px 12px;
     font-size: 14px;
     width: 100%;
   }
@@ -759,5 +759,57 @@ summary:focus-visible {
   .cj-council-box,
   .cj-card.is-open {
     padding: 18px;
+  }
+}
+
+@media (max-width: 760px) {
+  html {
+    scroll-padding-top: 116px;
+  }
+}
+
+@media (max-width: 420px) {
+  html {
+    scroll-padding-top: 144px;
+  }
+}
+
+#anniversary p {
+  max-width: 46em;
+  margin: 0 0 14px;
+}
+
+#anniversary h3 {
+  font-size: 22px;
+  font-weight: 400;
+  line-height: 1.45;
+  color: var(--cj-navy);
+  margin: 26px 0 10px;
+}
+
+#anniversary .cj-more-grid {
+  margin-top: 18px;
+}
+
+#anniversary .cj-more-item {
+  min-width: 0;
+}
+
+#anniversary .cj-more-item .cj-photo-btn {
+  aspect-ratio: 3 / 2;
+  overflow: hidden;
+}
+
+#anniversary .cj-more-item .cj-photo-btn img {
+  transition: transform 0.25s ease;
+}
+
+#anniversary .cj-more-item .cj-photo-btn:hover img {
+  transform: scale(1.015);
+}
+
+@media (min-width: 761px) {
+  #anniversary .cj-more-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }

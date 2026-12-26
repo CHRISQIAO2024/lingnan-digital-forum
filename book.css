@@ -2,3 +2,322 @@
 
 .book-purchase-band{background:#edf1f3;border-top:1px solid #dce3e8}.book-purchase{display:grid;grid-template-columns:1fr 210px;gap:45px;align-items:center;padding-top:50px;padding-bottom:50px}.book-purchase h2{font-size:30px;margin:10px 0 18px}.book-purchase p{font-size:15px;color:#556677}.book-purchase .purchase-note{font-size:12px;line-height:2;margin-top:20px}.book-purchase figure{margin:0;text-align:center}.book-purchase figure img{display:block;width:170px;height:161px;margin:0 auto;image-rendering:auto}.book-purchase figcaption{font-size:12px;color:#556677;line-height:1.9;margin-top:12px}@media(max-width:550px){.book-purchase{grid-template-columns:1fr;gap:24px;padding-block:35px}.book-purchase h2{font-size:26px}.book-purchase figure{text-align:left}.book-purchase figure img{margin:0}.book-purchase figcaption{margin-left:0}}
 .book-lab-band{background:#f6f2e8;border-block:1px solid #dfd6c3}.book-lab{display:grid;grid-template-columns:1.15fr .85fr;gap:52px;align-items:center;padding-top:68px;padding-bottom:68px}.book-lab-text .eyebrow{color:#886729}.book-lab-text h2{font-size:32px;line-height:1.45;margin:10px 0 14px;color:#102c4b}.book-lab-subtitle{font-size:19px;color:#7a5b24;margin:0 0 22px;padding-bottom:14px;border-bottom:1px solid #dfd6c3}.book-lab-text>p:not(.book-lab-subtitle){font-size:15px;line-height:2.05;color:#2a3b4d;margin:0 0 16px}.book-lab-quote{margin:22px 0 26px;padding:4px 0 4px 16px;border-left:3px solid #b89c65;font-size:17px;line-height:1.85;color:#102c4b}.book-lab-visual{margin:0}.book-lab-visual a{display:block;border:1px solid #dfd6c3;box-shadow:0 12px 28px rgba(16,44,75,.14);overflow:hidden;background:#0d2849}.book-lab-visual img{display:block;width:100%;height:auto}.book-lab-visual figcaption{margin-top:12px;font-size:13px;color:#697581;text-align:center}@media(max-width:900px){.book-lab{grid-template-columns:1fr;gap:28px;padding-block:44px}.book-lab-text h2{font-size:27px}.book-lab-subtitle{font-size:17px}}
+
+/* AI Evolution Bootcamp Section */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
+.book-page section[id] {
+  scroll-margin-top: 112px;
+}
+.book-button-secondary {
+  background: transparent;
+  color: #102c4b;
+  border: 1px solid #102c4b;
+}
+.book-button-secondary:hover {
+  background: #102c4b;
+  color: #fff;
+}
+.bootcamp-band {
+  background: #f8f6f1;
+  border-top: 1px solid #e4decb;
+}
+.bootcamp-wrap {
+  padding-top: 70px;
+  padding-bottom: 70px;
+}
+.bootcamp-header {
+  max-width: 780px;
+}
+.bootcamp-header h2 {
+  font-size: 32px;
+  line-height: 1.45;
+  margin: 10px 0 12px;
+  color: #102c4b;
+}
+.bootcamp-lead {
+  font-size: 19px;
+  color: #7a5b24;
+  margin: 0 0 22px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #e2dac6;
+}
+.bootcamp-intro p {
+  font-size: 15px;
+  line-height: 2.15;
+  color: #2c3e50;
+  margin: 0 0 14px;
+}
+.bootcamp-stats {
+  display: inline-block;
+  margin: 12px 0 0;
+  padding: 7px 14px;
+  background: #efeadd;
+  border: 1px solid #dfd6c1;
+  font-size: 13px;
+  color: #5b4927;
+  letter-spacing: .5px;
+}
+.bootcamp-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  flex-wrap: wrap;
+  margin: 38px 0 24px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid #d9d1be;
+}
+.bootcamp-year-title {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 400;
+  color: #102c4b;
+  letter-spacing: .5px;
+}
+.bootcamp-toggle {
+  background: #102c4b;
+  color: #fff;
+  border: 1px solid #102c4b;
+  padding: 10px 20px;
+  font-size: 13px;
+  transition: background .2s, color .2s;
+}
+.bootcamp-toggle:hover {
+  background: #1e4266;
+}
+.bootcamp-featured-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 28px;
+}
+.bootcamp-card {
+  background: #fff;
+  border: 1px solid #e5dfd0;
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+}
+.bootcamp-thumb {
+  position: relative;
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: #efece3;
+  overflow: hidden;
+  text-align: left;
+}
+.bootcamp-thumb img {
+  display: block;
+  width: 100%;
+  height: auto;
+  transition: transform .35s ease;
+}
+.bootcamp-thumb:hover img {
+  transform: scale(1.02);
+}
+.bootcamp-zoom {
+  position: absolute;
+  right: 10px;
+  bottom: 10px;
+  background: rgba(16, 44, 75, .82);
+  color: #fff;
+  font-size: 11px;
+  padding: 4px 10px;
+  letter-spacing: .5px;
+}
+.bootcamp-card-meta {
+  padding: 14px 4px 4px;
+}
+.bootcamp-card-meta time,
+.bootcamp-event-head time {
+  display: inline-block;
+  font-family: Arial, sans-serif;
+  font-size: 12px;
+  letter-spacing: 1px;
+  color: #8f703a;
+}
+.bootcamp-card-meta h3 {
+  margin: 6px 0 0;
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 1.55;
+  color: #152439;
+}
+.bootcamp-year-block {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+.bootcamp-group-head {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+.bootcamp-group-num {
+  font-family: Arial, sans-serif;
+  font-size: 12px;
+  color: #a18143;
+  letter-spacing: 1px;
+}
+.bootcamp-group-head h4 {
+  margin: 0;
+  font-size: 19px;
+  font-weight: 400;
+  color: #102c4b;
+}
+.bootcamp-events {
+  list-style: none;
+  margin: 0;
+  padding: 0 0 0 22px;
+  border-left: 2px solid #d5ccb5;
+  display: flex;
+  flex-direction: column;
+  gap: 26px;
+}
+.bootcamp-event {
+  position: relative;
+  background: #fff;
+  border: 1px solid #e5dfd0;
+  padding: 18px 20px;
+}
+.bootcamp-event::before {
+  content: "";
+  position: absolute;
+  left: -28px;
+  top: 24px;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #102c4b;
+  border: 2px solid #f8f6f1;
+}
+.bootcamp-event.is-text-only {
+  background: #fcfaf5;
+  padding: 14px 20px;
+}
+.bootcamp-event.is-text-only::before {
+  background: #b89c65;
+  top: 20px;
+}
+.bootcamp-event-head {
+  display: flex;
+  align-items: baseline;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.bootcamp-event-head h5 {
+  margin: 0;
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 1.55;
+  color: #152439;
+}
+.bootcamp-event-photos {
+  margin-top: 14px;
+  max-width: 720px;
+}
+.bootcamp-event-photos.is-pair {
+  max-width: none;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  align-items: start;
+}
+.bootcamp-footer {
+  margin-top: 40px;
+  padding-top: 26px;
+  border-top: 1px solid #dfd6c1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+.bootcamp-quote {
+  margin: 0;
+  padding-left: 16px;
+  border-left: 3px solid #b89c65;
+  font-size: 17px;
+  line-height: 1.85;
+  color: #102c4b;
+  max-width: 660px;
+}
+.dialog-stage {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+.dialog-nav {
+  background: rgba(255, 255, 255, .14);
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, .28);
+  width: 40px;
+  height: 48px;
+  font-size: 26px;
+  line-height: 1;
+  flex-shrink: 0;
+}
+.dialog-nav:hover {
+  background: rgba(255, 255, 255, .26);
+}
+.dialog-nav[hidden],
+.dialog-counter[hidden] {
+  display: none;
+}
+.dialog-counter {
+  display: block;
+  font-size: 12px;
+  color: #b8c5d3;
+  font-family: Arial, sans-serif;
+}
+@media (max-width: 800px) {
+  .book-page section[id] {
+    scroll-margin-top: 24px;
+  }
+  .bootcamp-wrap {
+    padding-top: 44px;
+    padding-bottom: 44px;
+  }
+  .bootcamp-header h2 {
+    font-size: 27px;
+  }
+  .bootcamp-lead {
+    font-size: 17px;
+  }
+  .bootcamp-featured-grid {
+    gap: 18px;
+  }
+}
+@media (max-width: 550px) {
+  .bootcamp-featured-grid,
+  .bootcamp-event-photos.is-pair {
+    grid-template-columns: 1fr;
+  }
+  .bootcamp-events {
+    padding-left: 16px;
+  }
+  .bootcamp-event {
+    padding: 14px;
+  }
+  .bootcamp-event::before {
+    left: -22px;
+  }
+  .bootcamp-event-head {
+    gap: 6px;
+    flex-direction: column;
+  }
+  .dialog-stage {
+    gap: 6px;
+  }
+  .dialog-nav {
+    width: 34px;
+    height: 42px;
+    font-size: 22px;
+  }
+}

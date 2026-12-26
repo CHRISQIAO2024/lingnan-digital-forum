@@ -30,5 +30,207 @@ window.BOOK = {
     '中国人常说，做成一件事，离不开天时、地利、人和。对这本书而言，田静师姐的提议恰逢其时，是天时；刘铭文老师的携手与支持，提供了成书的助力，是地利；实战训练营里四十多位学员的参与，尤其是八个真实案例的贡献，则是人和。因为有了这份机缘、助力与共创，一个想法才最终成为一本书。'
   ],
   closing: '愿我们在 AI 的路上，同进步，共进化。',
-  signature: 'AI Way，Always！'
+  signature: 'AI Way，Always！',
+  bootcamp: {
+    eyebrow: 'AI EVOLUTION BOOTCAMP',
+    title: 'AI进化实战训练营',
+    lead: '从个人探索到实践分享，记录我的AI进化足迹。',
+    paragraphs: [
+      '2026年1月31日，第一期AI进化实战训练营正式开营。',
+      '从实战训练营到商学院，从大学校园到青少年夏令营，从个人能力提升到企业经营管理，这一年，我一边学习，一边实践，一边分享，也在不断丰富和完善自己的AI进化方法论。',
+      '以下11场由我担任讲师、分享嘉宾或教练的活动，记录了这一年的部分实践足迹。'
+    ],
+    quote: '写了一本关于进化的书，回过头来才发现，自己也是这场进化的参与者。',
+    ctaText: '进入AI专题课堂 →',
+    ctaHref: 'jiangmen-ai-class.html',
+    years: [
+      {
+        year: 2026,
+        label: '2026 · 实践足迹',
+        groups: [
+          {
+            id: 'camp',
+            title: '从第一场实战训练营开始',
+            events: [
+              {
+                id: 1,
+                date: '2026-01-31',
+                title: '第一期AI进化实战训练营',
+                featured: true,
+                featuredPhotoIndex: 0,
+                photos: [
+                  {
+                    src: 'assets/book/bootcamp/01-20260131-1.jpg',
+                    width: 1080,
+                    height: 810,
+                    alt: '2026年1月31日第一期AI进化实战训练营现场授课交流'
+                  }
+                ]
+              },
+              {
+                id: 2,
+                date: '2026-02-04',
+                title: '第二期AI进化实战训练营',
+                featured: false,
+                photos: [
+                  {
+                    src: 'assets/book/bootcamp/02-20260204-1.jpg',
+                    width: 1080,
+                    height: 720,
+                    alt: '2026年2月4日第二期AI进化实战训练营结营合影'
+                  }
+                ]
+              },
+              {
+                id: 3,
+                date: '2026-03-07',
+                title: '第三期AI进化实战训练营',
+                featured: false,
+                photos: [
+                  {
+                    src: 'assets/book/bootcamp/03-20260307-1.jpg',
+                    width: 1080,
+                    height: 810,
+                    alt: '2026年3月7日第三期AI进化实战训练营现场实操授课'
+                  }
+                ]
+              },
+              {
+                id: 4,
+                date: '2026-03-08',
+                title: '第四期AI进化实战训练营',
+                featured: false,
+                photos: []
+              }
+            ]
+          },
+          {
+            id: 'business-school',
+            title: '走进商学院',
+            events: [
+              {
+                id: 5,
+                date: '2026-03-22',
+                title: '商学院分享 · AI与企业增长',
+                featured: true,
+                featuredPhotoIndex: 1,
+                photos: [
+                  {
+                    src: 'assets/book/bootcamp/05-20260322-1.jpg',
+                    width: 1080,
+                    height: 608,
+                    alt: '2026年3月22日商学院分享主题海报'
+                  },
+                  {
+                    src: 'assets/book/bootcamp/05-20260322-2.jpg',
+                    width: 1080,
+                    height: 720,
+                    alt: '2026年3月22日商学院分享舞台演讲现场'
+                  }
+                ]
+              },
+              {
+                id: 6,
+                date: '2026-04-08',
+                title: '商学院分享 · CEO的数字孪生',
+                featured: false,
+                photos: [
+                  {
+                    src: 'assets/book/bootcamp/06-20260408-1.jpg',
+                    width: 1080,
+                    height: 810,
+                    alt: '2026年4月8日商学院主题分享现场大屏与白板'
+                  },
+                  {
+                    src: 'assets/book/bootcamp/06-20260408-2.jpg',
+                    width: 1080,
+                    height: 810,
+                    alt: '2026年4月8日商学院分享交流课堂现场'
+                  }
+                ]
+              },
+              {
+                id: 7,
+                date: '2026-04-22',
+                title: '商学院AI实战训练营',
+                featured: false,
+                photos: [
+                  {
+                    src: 'assets/book/bootcamp/07-20260422-1.jpg',
+                    width: 1080,
+                    height: 810,
+                    alt: '2026年4月22日商学院AI实战训练营圆桌讨论现场'
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            id: 'diverse-classrooms',
+            title: '走进不同的课堂',
+            events: [
+              {
+                id: 8,
+                date: '2026-04-26',
+                title: '大学校园 · 数字论坛分享',
+                featured: false,
+                photos: [
+                  {
+                    src: 'assets/book/bootcamp/08-20260426-1.jpg',
+                    width: 1080,
+                    height: 720,
+                    alt: '2026年4月26日大学校园数字论坛讲台分享'
+                  }
+                ]
+              },
+              {
+                id: 9,
+                date: '2026-07-14',
+                title: '暑期夏令营 · AI编程教练',
+                featured: true,
+                featuredPhotoIndex: 0,
+                photos: [
+                  {
+                    src: 'assets/book/bootcamp/09-20260714-1.jpg',
+                    width: 1080,
+                    height: 720,
+                    alt: '2026年7月14日暑期夏令营AI编程训练营授课现场'
+                  }
+                ]
+              },
+              {
+                id: 10,
+                date: '2026-11-23',
+                title: '科技人才培育计划 · AI专题授课',
+                featured: true,
+                featuredPhotoIndex: 0,
+                photos: [
+                  {
+                    src: 'assets/book/bootcamp/10-20261123-1.jpg',
+                    width: 1080,
+                    height: 810,
+                    alt: '2026年11月23日科技人才培育计划AI专题授课现场'
+                  }
+                ]
+              },
+              {
+                id: 11,
+                date: '2026-12-19',
+                title: '校友理事大会 · AI分享交流',
+                featured: false,
+                photos: [
+                  {
+                    src: 'assets/book/bootcamp/11-20261219-1.jpg',
+                    width: 1080,
+                    height: 810,
+                    alt: '2026年12月19日校友理事大会AI主题分享现场'
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
 };

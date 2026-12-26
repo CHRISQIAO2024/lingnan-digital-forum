@@ -31,6 +31,25 @@ window.BOOK = {
   ],
   closing: '愿我们在 AI 的路上，同进步，共进化。',
   signature: 'AI Way，Always！',
+  audience: [
+    '零代码基础、希望把 AI 真正用进日常工作与生活的普通人',
+    '从“听说过、试用过”迈向稳定交付结果的非技术背景学习者',
+    '希望建立个人方法论与实战习惯的职场人、管理者与创作者'
+  ],
+  printPhotos: [
+    { src: 'assets/book/front-photo.jpg', label: '封面实拍', alt: '《AI进化十步法》封面实拍' },
+    { src: 'assets/book/back-photo.jpg', label: '封底实拍', alt: '《AI进化十步法》封底实拍' }
+  ],
+  navLinks: [
+    { label: '训练营', sub: '11场实战足迹', href: 'bootcamp.html', external: false },
+    { label: '本书介绍', sub: '简介·实拍·购书', href: 'book-intro.html', external: false },
+    { label: 'AI进化方法论', sub: '十级台阶·术器道', href: 'methodology.html', external: false },
+    { label: '小乔科学探索馆', sub: '亲子共同成长', href: 'https://qiaosciencelab.pages.dev/', external: true },
+    { label: '本书背后的故事', sub: '缘起与共创', href: 'book-story.html', external: false },
+    { label: '出版社商城', sub: '精装版购书', href: 'https://shop.mospbs.com/?s=goods/index/id/187.html', external: true },
+    { label: '江门专题课堂', sub: '21个实操案例', href: 'jiangmen-ai-class.html', external: false },
+    { label: '数字员工工作台', sub: '角色任务演示', href: 'digital-team-demo.html', external: false }
+  ],
   bootcamp: {
     eyebrow: 'AI EVOLUTION BOOTCAMP',
     title: 'AI进化实战训练营',
